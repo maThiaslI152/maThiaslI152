@@ -5,9 +5,9 @@
 I don't just look at data; I build the secure environments where that data lives.
 
 #### 🛠️ My Toolbox
-* **Languages:** Python 🐍, SQL 🗄️
-* **Infrastructure:** Podman 🐳, Docker 📦
-* **Data Visualization:** Looker Studio 📊
+* **Languages:** Python , SQL
+* **Infrastructure:** Podman , Docker 
+* **Data Visualization:** Google Data Studio
 
 #### 🔭 What I'm Working On
 Exploring the future of privacy-focused AI by building a self-hosted assistant, **OwlynnAI**.
